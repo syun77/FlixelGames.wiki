@@ -5,6 +5,8 @@ EZPlatformer(http://haxeflixel.com/demos/EZPlatformer/) の個人的な解析メ
 
 ## マップの表示
 
+マップデータのCSVを `Assets.getText` で取得。そしてFlxTilemapで表示
+
 ```haxe
 // FlxTilemap生成
 _level = new FlxTilemap();
