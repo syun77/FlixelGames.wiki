@@ -19,6 +19,16 @@ add(_level);
 
 # プレイヤー
 
+## プレイヤーの生成
+
+* maxVelocity に速度制限値を設定
+  * x: 80
+  * y: 200
+* acceleration.y に落下時の加速度を設定
+  * y: 200
+* drag.x に速度の減衰値を設定
+  * x: 80 * 4
+
 ```hx
 // プレイヤー生成
 _player = new FlxSprite(FlxG.width / 2 - 5);
