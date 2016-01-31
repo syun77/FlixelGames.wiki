@@ -5,7 +5,7 @@ EZPlatformer(http://haxeflixel.com/demos/EZPlatformer/) の個人的な解析メ
 
 ## マップの表示
 
-```have
+```haxe
 // FlxTilemap生成
 _level = new FlxTilemap();
 // マップデータのテキストCSV取得
