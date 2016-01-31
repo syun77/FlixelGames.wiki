@@ -20,4 +20,15 @@ add(_level);
 # プレイヤー
 
 ```hx
+// プレイヤー生成
+_player = new FlxSprite(FlxG.width / 2 - 5);
+// 赤い矩形の画像
+_player.makeGraphic(8, 8, FlxColor.CRIMSON);
+// 移動速度制限を設定
+_player.maxVelocity.set(80, 200);
+// 落下時の加速度の設定
+_player.acceleration.y = 200;
+// 移動量の減衰値を設定
+_player.drag.x = _player.maxVelocity.x * 4;
+add(_player);
 ```
