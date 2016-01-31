@@ -42,3 +42,28 @@ _player.acceleration.y = 200;
 _player.drag.x = _player.maxVelocity.x * 4;
 add(_player);
 ```
+
+## プレイヤー移動
+
+```hx
+// 左右移動の加速度を初期化
+_player.acceleration.x = 0;
+		
+if (FlxG.keys.anyPressed(["LEFT", "A"]))
+{
+  // 左に移動 (80 * 4)
+  _player.acceleration.x = -_player.maxVelocity.x * 4;
+}
+		
+if (FlxG.keys.anyPressed(["RIGHT", "D"]))
+{
+  // 右に移動 (80 * 4)
+  _player.acceleration.x = _player.maxVelocity.x * 4;
+}
+		
+if (FlxG.keys.anyJustPressed(["SPACE", "UP", "W"]) && _player.isTouching(FlxObject.FLOOR))
+{
+  // ジャンプ (200 / 2)
+  _player.velocity.y = -_player.maxVelocity.y / 2;
+}
+```
