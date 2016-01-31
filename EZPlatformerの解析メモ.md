@@ -67,3 +67,15 @@ if (FlxG.keys.anyJustPressed(["SPACE", "UP", "W"]) && _player.isTouching(FlxObje
   _player.velocity.y = -_player.maxVelocity.y / 2;
 }
 ```
+
+## プレイヤーまとめ
+|行動|パラメータ|値|
+|:--|:--|:--|
+|移動量の制限(X)|maxVelocity.x|80|
+|移動量の制限(Y)|maxVelocity.y|200|
+|加速度(Y)|acceleration.y|200|
+|移動量の減衰(X)|drag.x|80 * 4|
+|左移動|acceleration.x|-80 * 4|
+|右移動|acceleration.x|80 * 4|
+|ジャンプ|velocity.y|200 / 2|
+
