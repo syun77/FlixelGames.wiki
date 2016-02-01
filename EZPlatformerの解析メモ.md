@@ -13,7 +13,7 @@ _level = new FlxTilemap();
 // マップデータのテキストCSV取得
 var map = Assets.getText("assets/level.csv");
 // マップの生成 (タイル画像は自動)
-_level.loadMap(, GraphicAuto, 0, 0, FlxTilemap.AUTO);
+_level.loadMap(map, GraphicAuto, 0, 0, FlxTilemap.AUTO);
 add(_level);
 ```
 
